@@ -1,4 +1,4 @@
-![](http://i60.tinypic.com/vgio1z.png)
+![](http://i60.tinypic.com/23robyc.png)
 
 1. Browse
 
