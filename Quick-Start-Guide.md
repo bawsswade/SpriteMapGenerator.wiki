@@ -1,5 +1,5 @@
 1. Add sprites to left panel by either pressing browse or going to the menu bar File and then Open.
-![](http://tinypic.com/r/281an89/8)
+![](http://i59.tinypic.com/281an89.png)
 
 2. Select one or multiple images to be added to the list of sprites.
 
