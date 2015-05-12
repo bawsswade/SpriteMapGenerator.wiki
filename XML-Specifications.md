@@ -4,7 +4,8 @@ Sprites:
 
     count - total count of all the sprites in the sprite sheet
     
-Sprite
+Sprite:
+
         y - the top y placement of the specific sprite
 
         x - the left x placement of the specific sprite
