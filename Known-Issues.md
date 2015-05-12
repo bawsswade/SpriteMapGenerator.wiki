@@ -1,0 +1,1 @@
+1. Scroll bar for atlas is not working. Have to have a set size for canvas.
