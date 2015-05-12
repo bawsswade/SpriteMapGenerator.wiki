@@ -4,6 +4,7 @@ This Sprite Map Generator takes in any number of sprites and packs them into a P
 
 
 **Main Menu**
+
 [Known Issues](https://github.com/bawsswade/SpriteMapGenerator/wiki/Known-Issues)
 
 [Quick Start Guide](https://github.com/bawsswade/SpriteMapGenerator/wiki/Quick-Start-Guide)
