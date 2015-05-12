@@ -2,7 +2,7 @@
 ![](http://i59.tinypic.com/281an89.png)
 
 2. Select one or multiple images to be added to the list of sprites.
-![](http://i59.tinypic.com/281an89.jpg)
+![](http://i59.tinypic.com/2vm6iib.png)
 
 3. Click 'Add to Sprite Sheet'
 ![](http://i61.tinypic.com/20pddtk.png)
