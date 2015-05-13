@@ -4,4 +4,6 @@
 
 2. Sprite Previewer - Preview individual sprites
 
-3. 
+3. Sprite Info - Basic sprite info: list of all sprites, size, 
+
+4. Atlas Previewer - Preview of sprite sheet
